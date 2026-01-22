@@ -33,8 +33,8 @@ Each lesson has a designated dialogue using the vocab lists. Here are the origin
 
 ### Compressed Audio (Copies)
 I've created compressed copies of all the mp3 files and saved them to this repository. They're compressed to 24kbps using the opus (.ogg) format. The quality is still quite similar and very comprehensible. Here are the new compressed files:
-* CP2103 Audio Files
-* CP2104 Audio Files
+* [CP2103 Audio Files](https://github.com/yilverdeja/cantonese-yale-cuhk-scolar/tree/master/CP2103/Audio)
+* [CP2104 Audio Files](https://github.com/yilverdeja/cantonese-yale-cuhk-scolar/tree/master/CP2104/Audio)
 
 ## Information
 ### Contributions
